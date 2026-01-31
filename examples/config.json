@@ -1,0 +1,9 @@
+{
+    "vaultPath": "/home/aphilas/Obsidian/Alexandria",
+    "dailyPath": "Personal/Journal/%Y/%Y-%m/%Y-%m-%d.md",
+    "weeklyPath": "Personal/Journal/%Y/%Y-%m/%G-W%V.md",
+    "monthlyPath": "Personal/Journal/%Y/%Y-%m/%Y-%m.md",
+    "quarterlyPath": "Personal/Journal/%Y/%Y-Q%Q.md",
+    "yearlyPath": "Personal/Journal/%Y/%Y.md",
+    "editor": "zeditor"
+  }
